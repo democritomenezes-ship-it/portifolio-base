@@ -13,7 +13,7 @@ const portfolio = {
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/democritomenezes-ship-it"
             },
             {
                 "rotulo": "LinkedIn",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Olá! Meu nome é Democrito Racanelli e sou estudante da área de Tecnologia. Tenho interesse em programação, desenvolvimento web e inovação. Estou sempre buscando aprimorar meus conhecimentos em HTML, CSS, JavaScript, lógica de programação, Git e GitHub. Gosto de aprender coisas novas, enfrentar desafios e transformar ideias em projetos práticos. Meu objetivo é crescer profissionalmente na área de tecnologia e desenvolver soluções que possam facilitar a vida das pessoas."
         },
         {
             "id": "habilidades",

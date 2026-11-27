@@ -1,10 +1,12 @@
+
 :root {
-    --cor-primaria: #2563eb;
-    --cor-fundo: #0f172a;
-    --cor-card: #1e293b;
+    /* ALTERAÇÃO 1: Novas cores do portfólio */
+    --cor-primaria: #8b5cf6;
+    --cor-fundo: #171126;
+    --cor-card: #261c3a;
     --cor-texto: #f8fafc;
-    --cor-muted: #94a3b8;
-    --borda: rgba(148, 163, 184, 0.2);
+    --cor-muted: #c4b5d8;
+    --borda: rgba(196, 181, 216, 0.2);
 }
 
 * {
@@ -30,12 +32,19 @@ body {
     align-items: center;
 }
 
+/* ALTERAÇÃO 2: Avatar com novo visual */
 .avatar {
     width: 112px;
     height: 112px;
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid var(--cor-primaria);
+    border: 4px solid var(--cor-primaria);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.08);
 }
 
 .hero-info {
@@ -56,15 +65,23 @@ body {
     gap: 0.75rem;
 }
 
+/* ALTERAÇÃO 3: Botões com animação */
 .btn {
     display: inline-block;
-    padding: 0.45rem 0.9rem;
+    padding: 0.55rem 1rem;
     border-radius: 8px;
     background: var(--cor-primaria);
     color: #fff;
     text-decoration: none;
     font-size: 0.9rem;
-    font-weight: 500;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #a78bfa;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
 }
 
 .nav {
@@ -82,10 +99,11 @@ body {
     color: var(--cor-muted);
     text-decoration: none;
     font-size: 0.95rem;
+    transition: color 0.3s ease;
 }
 
 .nav a:hover {
-    color: var(--cor-texto);
+    color: var(--cor-primaria);
 }
 
 .container {
@@ -109,8 +127,15 @@ body {
     border: 1px solid var(--borda);
     border-radius: 12px;
     padding: 1.25rem;
+    transition: all 0.3s ease;
 }
 
+.card-box:hover {
+    border-color: var(--cor-primaria);
+    transform: translateY(-4px);
+}
+
+/* ALTERAÇÃO 4: Tags com destaque */
 .lista-tags {
     display: flex;
     flex-wrap: wrap;
@@ -124,6 +149,13 @@ body {
     padding: 0.35rem 0.75rem;
     border-radius: 999px;
     font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.tag:hover {
+    background: var(--cor-primaria);
+    color: #fff;
+    transform: scale(1.05);
 }
 
 .grid-cards {
@@ -132,6 +164,7 @@ body {
     gap: 1rem;
 }
 
+/* ALTERAÇÃO 5: Cards de projetos com animação */
 .projeto-card {
     background: var(--cor-card);
     border: 1px solid var(--borda);
@@ -140,6 +173,13 @@ body {
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
+    transition: all 0.3s ease;
+}
+
+.projeto-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--cor-primaria);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.2);
 }
 
 .projeto-card a {
@@ -147,6 +187,11 @@ body {
     text-decoration: none;
     font-weight: 600;
     margin-top: auto;
+    transition: color 0.3s ease;
+}
+
+.projeto-card a:hover {
+    color: #c4b5fd;
 }
 
 .footer {
@@ -155,4 +200,34 @@ body {
     color: var(--cor-muted);
     font-size: 0.85rem;
     border-top: 1px solid var(--borda);
+}
+
+/* ALTERAÇÃO 6: Responsividade para celulares */
+@media (max-width: 600px) {
+    .hero {
+        padding: 2rem 1rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-info {
+        min-width: 100%;
+    }
+
+    .links {
+        justify-content: center;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 0.75rem;
+    }
+
+    .container {
+        padding: 1.5rem 1rem 3rem;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
 }
