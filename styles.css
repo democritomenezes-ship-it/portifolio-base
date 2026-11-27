@@ -165,10 +165,10 @@ body {
 }
 
 :root {
-    --cor-fundo: #f10000;
+    --cor-fundo: #490707;
 }
 body {
-    background-color: #f00101 !important;
+    background-color: #640808 !important;
 }
 body {
     background-color: var(--cor-fundo);
