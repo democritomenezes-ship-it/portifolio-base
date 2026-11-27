@@ -1,8 +1,8 @@
 
 :root {
-    /* ALTERAÇÃO 1: Novas cores do portfólio */
+   
     --cor-primaria: #8b5cf6;
-    --cor-fundo: #171126;
+    --cor-fundo: #005000;
     --cor-card: #261c3a;
     --cor-texto: #f8fafc;
     --cor-muted: #c4b5d8;
@@ -32,14 +32,14 @@ body {
     align-items: center;
 }
 
-/* ALTERAÇÃO 2: Avatar com novo visual */
+
 .avatar {
     width: 112px;
     height: 112px;
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid var(--cor-primaria);
-    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
     transition: transform 0.3s ease;
 }
 
@@ -65,7 +65,7 @@ body {
     gap: 0.75rem;
 }
 
-/* ALTERAÇÃO 3: Botões com animação */
+
 .btn {
     display: inline-block;
     padding: 0.55rem 1rem;
