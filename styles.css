@@ -164,7 +164,13 @@ body {
     gap: 1rem;
 }
 
+:root {
+    --cor-fundo: #f10000;
+}
 
+body {
+    background-color: var(--cor-fundo);
+}
 .projeto-card {
     background: var(--cor-card);
     border: 1px solid var(--borda);
