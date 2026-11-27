@@ -167,7 +167,9 @@ body {
 :root {
     --cor-fundo: #f10000;
 }
-
+body {
+    background-color: #f00101 !important;
+}
 body {
     background-color: var(--cor-fundo);
 }
