@@ -164,7 +164,7 @@ body {
     gap: 1rem;
 }
 
-/* ALTERAÇÃO 5: Cards de projetos com animação */
+
 .projeto-card {
     background: var(--cor-card);
     border: 1px solid var(--borda);
@@ -202,7 +202,7 @@ body {
     border-top: 1px solid var(--borda);
 }
 
-/* ALTERAÇÃO 6: Responsividade para celulares */
+
 @media (max-width: 600px) {
     .hero {
         padding: 2rem 1rem;
